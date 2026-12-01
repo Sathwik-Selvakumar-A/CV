@@ -66,3 +66,8 @@ footer{background:var(--navy);color:#9ea8b6;padding:24px 0;font-size:.9rem;borde
  .hero svg.contour{width:130%;right:-40%;opacity:.35}}
 @media(max-width:480px){.tools{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fade{animation:none}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.faq{max-width:760px}.faq details{border-top:1px solid var(--line);padding:16px 0}.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;font-family:var(--serif);font-size:1.2rem;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";color:var(--gold-d);font-size:1.4rem;line-height:1}
+.faq details[open] summary::after{content:"\2212"}.faq details p{margin:12px 0 0}
